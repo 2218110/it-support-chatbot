@@ -38,24 +38,26 @@ def get_valid_selection(valid_options: dict) -> str:
 
 
 def main() -> None:
-    print("\nWelcome to IT Support Chatbot")
+    normalize_text(" my outlook!!!   not working?? ")
 
-    try:
-        while True:
-            display_menu(MENU)
+    # print("\nWelcome to IT Support Chatbot")
 
-            selection = get_valid_selection(MENU)
-            selected_option = MENU[selection]
+    # try:
+    #     while True:
+    #         display_menu(MENU)
 
-            print(selected_option["response"])
+    #         selection = get_valid_selection(MENU)
+    #         selected_option = MENU[selection]
 
-            if selected_option["exit"]:
-                break
+    #         print(selected_option["response"])
 
-            print()
+    #         if selected_option["exit"]:
+    #             break
 
-    except (KeyboardInterrupt, EOFError):
-        print("\nOperation cancelled.")
+    #         print()
+
+    # except (KeyboardInterrupt, EOFError):
+    #     print("\nOperation cancelled.")
 
 
 if __name__ == "__main__":
