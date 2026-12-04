@@ -7,7 +7,6 @@ def detect_intent(text:str,
                   ) -> set[str]:
     # tokenizing the input text using processor module
     tokenized_set = set(normalize_text(text).split())
-    print(tokenized_set)
     intents = set()
     for token in tokenized_set:
         for intent,keywords in default_keywords.items():
