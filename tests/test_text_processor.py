@@ -34,6 +34,3 @@ class TestTextProcessor(unittest.TestCase):
 
         self.assertEqual(normalize_text(normalized), normalized)
 
-
-if __name__ == "__main__":
-    unittest.main()
