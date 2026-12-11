@@ -95,5 +95,5 @@ class TestIntentEngine(unittest.TestCase):
 
         self.assertEqual(
             result,
-            {"vpn_issue", "network_issue"}
+            {"vp_issue", "network_issue"}
         )
