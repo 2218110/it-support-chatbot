@@ -18,10 +18,8 @@ jobs:
       - name: Checkout source code
         uses: actions/checkout@v6
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.11"
+      - name: Build docker image
+        run: docker build -t it-support-chatbot:ci .
 
       - name: Run automated tests
-        run: python -m unittest -v
+        run: docker run --rm it-support-chatbot:ci python -m unittest -v

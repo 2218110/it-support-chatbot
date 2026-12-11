@@ -1,0 +1,12 @@
+services:
+ chatbot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: it-support-chatbot:v1
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./src:/app/src/
+      - ./tests:/app/tests/
+      
