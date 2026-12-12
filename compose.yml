@@ -7,6 +7,10 @@ services:
     stdin_open: true
     tty: true
     volumes:
-      - ./src:/app/src/
-      - ./tests:/app/tests/
-      
+      - .:/app
+    ports:
+      - 127.0.0.1:8000:8000
+    command: python manage.py runserver 0.0.0.0:8000
+    environment:
+      DJANGO_DEBUG: "True"
+      DJANGO_SECRET_KEY: "local-development-only-p##dpu5ah@6m_$6oh1wub3=929mf%0oo0mebzdu+9itsh2(2j("

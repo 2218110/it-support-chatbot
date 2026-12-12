@@ -22,4 +22,4 @@ jobs:
         run: docker build -t it-support-chatbot:ci .
 
       - name: Run automated tests
-        run: docker run --rm it-support-chatbot:ci python -m unittest -v
+        run: docker run --rm -e 'DJANGO_SECRET_KEY=*$$^b9i4c#wgg-dp9oy*c(tx%70#*-)&ba@rddtybrducbjh*o-django-insecure-ci-testing-only' it-support-chatbot:ci python manage.py test -v 2
