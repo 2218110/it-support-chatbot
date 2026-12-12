@@ -11,5 +11,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY src/ ./src/
 COPY tests/ ./tests/
+COPY chatbot_project/ ./chatbot_project/
+COPY chatbot/ ./chatbot/
+COPY manage.py ./manage.py
 
 CMD ["python", "-m", "src.main"]
